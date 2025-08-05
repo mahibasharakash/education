@@ -1,0 +1,94 @@
+/* --- --- --- --- --- --- --- --- --- --- --- --- ---
+
+    Theme Name  :   Education io
+	Theme URI   :   https://education.thethemeai.com/
+	Description :   The Multi-Purpose One Page Template
+	Author      :   Mahi Bashar Akash
+	Author URI  :   https://github.com/mahibashardeveloper
+	Version     :   1.0
+
+--- --- --- --- --- --- --- --- --- --- --- --- --- */
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 00 root
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/00_root";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 01 typography
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/01_typography";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 02 dropdown
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/02_dropdown";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 03 background
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/03_background";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 04 button
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/04_button";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 05 accordion
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/05_accordion";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 06 table
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/06_table";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 07 form
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/07_form";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 08 pagination
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/08_pagination";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- 09 preloader
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/09_animation";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- width & height
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "components/width_&_height";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- front portal
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "weights/front-portal";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- admin portal
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "weights/admin-portal";
+
+/* --- --- --- --- --- --- --- --- --- ---
+--- --- --- auth portal
+--- --- --- --- --- --- --- --- --- --- */
+
+@import "weights/auth-portal";

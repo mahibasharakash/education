@@ -1,0 +1,30 @@
+$iteration: 2560;
+
+$base-value: 1px;
+
+@for $i from 1 through $iteration {
+
+    .wpx-#{$i} {
+        width: $base-value * $i !important;
+    }
+
+    .hpx-#{$i} {
+        height: $base-value * $i !important;
+    }
+
+}
+
+.scrollbar {
+    overflow-y: scroll;
+
+    &::-webkit-scrollbar {
+        background-color: transparent;
+        width: 5px !important;
+        height: 5px !important;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: var(--light-gray);
+        height: 5px !important;
+    }
+}
